@@ -39,5 +39,6 @@ public class NilaiKelompok18 {
             System.out.println("Kelompok Terbaik: " + kelTerbaik);
             System.out.println("Rata-rata Tertinggi: " + rataTertinggi);
         }
+        sc.close();
     }
 }

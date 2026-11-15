@@ -17,5 +17,6 @@ public class Tugas218 {
         } 
         
         System.out.println("Jumlah seluruh angka: " + total); 
+        sc.close();
     }
 }

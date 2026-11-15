@@ -11,6 +11,6 @@ public class Tugas118 {
             } 
             System.out.println();
         }
-        
+        sc.close();
     }
 }
