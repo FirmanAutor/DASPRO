@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class tugas1_21 {
+public class studikasus1_18 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 

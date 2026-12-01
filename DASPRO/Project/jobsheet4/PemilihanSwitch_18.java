@@ -5,7 +5,7 @@ public class PemilihanSwitch_18 {
 
         System.out.println("--- Cetak KRS SIAKAD");
         System.out.print("Masukan Semester Saat Ini: ");
-        double semester = sc.nextDouble();
+        int semester = sc.nextInt();
 
         switch (semester) {
             case 1:

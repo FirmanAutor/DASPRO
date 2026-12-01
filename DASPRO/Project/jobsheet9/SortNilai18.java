@@ -1,5 +1,5 @@
 import java.util.Arrays;
-public class SortNilai01 {
+public class SortNilai18 {
     public static void main(String[] args) {
 
         int[] nilai = {78, 65, 90, 55, 88, 72};
