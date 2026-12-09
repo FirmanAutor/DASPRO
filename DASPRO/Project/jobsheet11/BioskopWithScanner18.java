@@ -3,7 +3,6 @@ import java.util.Scanner;
 public class BioskopWithScanner18 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
         String[][] penonton = new String[4][2];
         int pilihan;
 
@@ -60,6 +59,5 @@ public class BioskopWithScanner18 {
 
         } while (pilihan != 3);
 
-        sc.close();
     }
 }
