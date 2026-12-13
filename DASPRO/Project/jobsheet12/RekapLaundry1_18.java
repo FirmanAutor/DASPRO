@@ -1,22 +1,16 @@
-
 import java.util.Scanner;
-
 public class RekapLaundry1_18 {
-
     static String[] layanan = {
         "Cuci Kering",
         "Cuci Setrika",
         "Setrika Saja",
         "Express"
     };
-
     static int[] harga = {6000, 8000, 5000, 12000};
-
     static String[] hari = {
         "Senin", "Selasa", "Rabu",
         "Kamis", "Jumat", "Sabtu"
     };
-
     static void inputData(int[][] data) {
         Scanner sc = new Scanner(System.in);
 
@@ -30,7 +24,6 @@ public class RekapLaundry1_18 {
             }
         }
     }
-
     static void tampilData(int[][] data) {
         System.out.println("\nREKAP BERAT CUCIAN");
 
@@ -39,7 +32,6 @@ public class RekapLaundry1_18 {
         for (int j = 0; j < hari.length; j++) {
             System.out.printf("%-10s", hari[j]);
         }
-
         System.out.println();
 
         for (int i = 0; i < data.length; i++) {
@@ -52,7 +44,6 @@ public class RekapLaundry1_18 {
             System.out.println();
         }
     }
-
     static int totalPerLayanan(int[][] data, int idxLayanan) {
         int total = 0;
 

@@ -1,21 +1,15 @@
-
 import java.util.Scanner;
-
 public class BankSampah18 {
-
     static double[] inputSetoran(int n) {
         Scanner sc = new Scanner(System.in);
         double[] setoran = new double[n];
-
         for (int i = 0; i < n; i++) {
             System.out.print("Masukkan setoran nasabah ke-" 
                     + (i + 1) + " (kg): ");
             setoran[i] = sc.nextDouble();
         }
-
         return setoran;
     }
-
     static void tampilSetoran(double[] setoran) {
         System.out.println("\nDaftar Setoran Nasabah:");
 
@@ -24,17 +18,14 @@ public class BankSampah18 {
                     + ": " + setoran[i] + " kg");
         }
     }
-
     static double totalSetoran(double[] setoran) {
         double total = 0;
 
         for (int i = 0; i < setoran.length; i++) {
             total += setoran[i];
         }
-
         return total;
     }
-
     static double hitungSaldo(double berat, double harga) {
         return berat * harga;
     }

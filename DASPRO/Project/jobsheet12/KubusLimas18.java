@@ -1,28 +1,20 @@
-
 import java.util.Scanner;
-
 public class KubusLimas18 {
-
     static int luasPersegi(int s) {
         return s * s;
     }
-
     static int volumeKubus(int s) {
         return s * s * s;
     }
-
     static int luasPermukaanKubus(int s) {
         return 6 * luasPersegi(s);
     }
-
     static double volumeLimasPersegi(int s, int t) {
         return (double) luasPersegi(s) * t / 3;
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int pilihan, s, t;
-
         do {
             System.out.println("\n=== MENU BANGUN RUANG ===");
             System.out.println("1. Luas Persegi");
@@ -32,11 +24,9 @@ public class KubusLimas18 {
             System.out.println("0. Keluar");
             System.out.print("Pilih menu: ");
             pilihan = sc.nextInt();
-
             if (pilihan >= 1 && pilihan <= 4) {
                 System.out.print("Masukkan sisi: ");
                 s = sc.nextInt();
-
                 switch (pilihan) {
                     case 1:
                         System.out.println("Luas Persegi: "
